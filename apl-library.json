@@ -3,7 +3,7 @@
  "package": "testbook",
  "version": "1.0.0",
  "title": "مكتبة testbook للغة APL",
- "description": "مكتبة testbook للغة APL. كلمات عربية للغة APL تلف حزمة testbook.",
+ "description": "اختبار الشيفرة داخل دفاتر Jupyter بأسماء عربية: الخلايا والتنفيذ.",
  "entry": "testbook_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
